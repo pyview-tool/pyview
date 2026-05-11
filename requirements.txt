@@ -6,7 +6,7 @@ tomlkit>=0.7.0
 
 # Backend server dependencies
 fastapi>=0.104.1
-uvicorn[standard]>=0.24.0
+uvicorn[standard]>=0.39.0
 pydantic>=2.4.2
 python-multipart>=0.0.6
 websockets>=12.0
